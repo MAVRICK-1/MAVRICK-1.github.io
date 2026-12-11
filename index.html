@@ -24,7 +24,7 @@ nav .wrap{display:flex;gap:18px;overflow-x:auto;padding-top:12px;padding-bottom:
 nav a{color:var(--mut)}nav a:hover{color:var(--fg);text-decoration:none}
 </style>
 <nav><div class="wrap">
-<a href="#about">About</a><a href="#cncf">CNCF</a><a href="#ebpf">eBPF</a><a href="#mentoring">Mentoring</a><a href="#opensource">Open source</a><a href="#talks">Talks</a><a href="#writing">Writing</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#honors">Honors</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#ebpf">eBPF</a><a href="#cncf">CNCF</a><a href="#mentoring">Mentoring</a><a href="#opensource">Open source</a><a href="#talks">Talks</a><a href="#writing">Writing</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#honors">Honors</a><a href="#contact">Contact</a>
 </div></nav>
 
 <style>
@@ -38,16 +38,30 @@ header h1{font-size:clamp(34px,6vw,52px);letter-spacing:-.02em}
 <header id="about"><div class="wrap">
 <img class="avatar" src="img/me.jpg" alt="Rishi Mondal" width="120" height="120">
 <h1>Rishi Mondal</h1>
-<p class="role">Site Reliability Engineer at Obmondo · Open Source Contributor · CNCF KubeStellar Maintainer · Developer Advocate</p>
+<p class="role">eBPF Foundation Community &amp; Advocacy Fellow 2026 · Site Reliability Engineer at Obmondo · CNCF KubeStellar Maintainer · Developer Advocate</p>
 <p style="max-width:720px;margin:0 0 10px;font-weight:600">Linux Foundation Mentorship (LFX): Mentee to Maintainer to Mentor, all within a single year.</p>
 <p style="max-width:720px;margin:0">I run Kubernetes and Linux fleets in production, maintain open-source cloud native projects, and spend a lot of time helping other people make their first real contributions. I speak and write regularly, organise Cloud Native meetups in Kolkata, Hooghly and Durgapur, and mentor through the Linux Foundation Mentorship program (LFX) and Google Summer of Code. Based in Hooghly, West Bengal, India, and used to working remotely across time zones.</p>
 <div class="chips">
-<span class="chip">Open Source Contributor</span><span class="chip">CNCF KubeStellar Maintainer</span><span class="chip">Linux Foundation Mentorship (LFX) Mentor</span><span class="chip">GSoC Mentor (CNCF, OWASP)</span><span class="chip">Docker Ambassador</span><span class="chip">eBPF Foundation Fellow 2026</span>
+<span class="chip">eBPF Foundation Fellow 2026</span><span class="chip">Open Source Contributor</span><span class="chip">CNCF KubeStellar Maintainer</span><span class="chip">Linux Foundation Mentorship (LFX) Mentor</span><span class="chip">GSoC Mentor (CNCF, OWASP)</span><span class="chip">Docker Ambassador</span>
 </div>
 <div class="links">
 <a href="https://contribcard.cncf.io/MAVRICK-1">CNCF Contributions</a><a href="https://mentorship.lfx.linuxfoundation.org/mentor/711a2840-0900-42c7-b115-b59799027e80">Linux Foundation Mentor profile</a><a href="https://github.com/MAVRICK-1">GitHub</a><a href="https://linkedin.com/in/rishi-mondal-5238b2282">LinkedIn</a><a href="https://www.docker.com/captains/rishi-mondal/">Docker profile</a>
 </div>
 </div></header>
+
+<section id="ebpf"><div class="wrap">
+<h2>eBPF Foundation Fellowship, 2026</h2>
+<img class="feature" src="img/ebpf-logo.jpg" alt="eBPF Foundation" width="300" height="123">
+<p class="lead">Selected as one of two 2026 Community &amp; Advocacy Fellows by the eBPF Foundation, alongside Dr. Constanze Roedig. The fellowship is six months of financial and institutional support for contributors who are not employed full-time on eBPF, so they can produce guides, labs, tools and talks for the wider community. <a href="https://ebpf.foundation/ebpf-foundation-announces-2026-community-advocacy-fellowship-recipients/">Official announcement</a></p>
+<h3>My project: production eBPF operations and debugging resources</h3>
+<p>Most eBPF material is either a beginner &ldquo;hello world&rdquo; or a high-level architecture overview. Very little covers what to do when eBPF is already running in a real cluster and something looks wrong. I draw on my experience operating Cilium and Hubble across multi-cloud and bare-metal infrastructure to fill that gap.</p>
+<div class="two">
+<div class="card"><h3>What I am producing</h3><p>A runnable tutorial repository, videos, blog posts, demos of eBPF working with different tools and projects, and documentation contributions to the official eBPF docs.</p></div>
+<div class="card"><h3>Reaching more people</h3><p>Learning material translated into Bengali and Hindi, and community talks across Europe, Asia and the Middle East.</p></div>
+</div>
+<blockquote>&ldquo;One of my most useful eBPF lessons came from a Grafana dashboard full of blank panels at 2 AM. Hubble had all the data, but we just couldn&rsquo;t see what it was telling us.&rdquo;<cite>Rishi Mondal, eBPF Foundation announcement</cite></blockquote>
+<p class="meta">Why eBPF: it sits where my daily work is, on Linux hosts, Kubernetes networking and observability. My CNCF post on Prometheus and Cilium metrics comes straight from debugging that stack in production, and my fellowship work builds on it.</p>
+</div></section>
 
 <style>
 section{padding:34px 0;border-top:1px solid var(--line)}
@@ -102,16 +116,10 @@ section h2{font-size:24px;margin-bottom:18px}
 </div>
 </div></section>
 
-<section id="ebpf"><div class="wrap">
-<h2>eBPF</h2>
-<div class="two" style="margin-top:0">
-<div class="card"><img class="logo" src="img/ebpf-foundation.png" alt="" width="40" height="40"><h3>eBPF Foundation Community Advocacy Fellow, 2026</h3><p>Selected for the 2026 cohort of the eBPF Foundation's Community and Advocacy Fellowship, which supports people growing the eBPF ecosystem through education, documentation and community work. <a href="https://ebpf.foundation/ebpf-foundation-announces-2026-community-advocacy-fellowship-recipients/">Announcement</a></p></div>
-<div class="card"><h3>Why eBPF</h3><p>It sits where my daily work is: Linux hosts, Kubernetes networking and observability. My CNCF post on Prometheus and Cilium metrics comes straight from debugging that stack in production, and my fellowship work builds on it.</p></div>
-</div>
-</div></section>
 
 <section id="mentoring"><div class="wrap">
 <h2>Mentoring</h2>
+<figure class="shot"><img src="img/kubecon.png" alt="Slide at KubeCon + CloudNativeCon India titled 9 CNCF LFX Mentees to Maintainers, featuring Rishi Mondal for KubeStellar" loading="lazy"><figcaption>Featured as one of the &ldquo;9 CNCF LFX Mentees &rarr; Maintainers&rdquo; at KubeCon + CloudNativeCon India. <a href="https://lnkd.in/p/dHUkgyhm">Read the post</a></figcaption></figure>
 <div class="two" style="margin-top:0">
 <div class="card"><h3>Linux Foundation Mentorship project: Building a Plugin System</h3><p>CNCF KubeStellar, 2025 Term 2 (Jun–Aug 2025). A plugin system with a Go backend API and React frontend so users can discover, install and manage plugins. Mentee: Aayush Saini. Completed.</p></div>
 <div class="card"><h3>Linux Foundation Mentorship project: Marketplace UI and UI Optimization</h3><p>CNCF KubeStellar, 2025 Term 2 (Jun–Aug 2025). A plugin marketplace UI with install, update and delete flows, plus advanced resource filtering across the UI. Mentee: Shivam Kumar. Completed.</p></div>
@@ -204,10 +212,12 @@ ul.list li:last-child{border-bottom:0}
 <h2>Experience</h2>
 <div class="job"><div class="top"><div><span class="ttl">Site Reliability Engineer</span> · <a href="https://obmondo.com">Obmondo (EnableIT)</a>, Remote</div><div class="meta">Feb 2026 – present</div></div>
 <ul><li>Operate production Kubernetes clusters across cloud and on-premise sites with KubeAid, and Linux fleets with LinuxAid.</li><li>Terraform for client infrastructure, Argo CD, sealed-secrets, cluster RBAC, Keycloak/OIDC, certificates with cert-manager.</li><li>Batch backup jobs on KubeAid clusters (Rook-Ceph storage, S3-compatible target), monitored and re-run on failure.</li><li>Prometheus and Grafana alerting and dashboards, on-call rotation, post-incident reports.</li><li>LLM pipelines in KubeAid and the Artoo internal ops bot.</li></ul></div>
-<div class="job"><div class="top"><div><span class="ttl">Official Maintainer</span> · <a href="https://github.com/kubestellar">CNCF KubeStellar</a></div><div class="meta">Mar 2025 – present</div></div>
-<ul><li>Develop across the React UI, Go backend and infrastructure repos; review contributor PRs.</li><li>CI/CD with GitHub Actions and Argo CD, and infrastructure as code to provision KubeStellar across cloud providers.</li></ul></div>
 <div class="job"><div class="top"><div><span class="ttl">Software Engineer</span> · Google Summer of Code, UC OSPO, California</div><div class="meta">May–Aug 2024 and May–Aug 2025</div></div>
-<ul><li>Selected twice. Built the Causeway platform with TypeScript, Angular and Firebase, plus Prometheus and Grafana monitoring and GitHub Actions CI/CD. <a href="https://gsoc-causeway.vercel.app/">gsoc-causeway.vercel.app</a></li></ul></div>
+<div class="jobimg"><img src="img/ucsc-ospo.png" alt="UC Santa Cruz Open Source Program Office" width="64" height="64"><p>Selected twice. Project: <i>Causeway: Improving the Core Infrastructure and Experience</i>, mentored by David Lee at the UC Santa Cruz Open Source Program Office. Causeway teaches web development by breaking an application into a hierarchy of micro-roles, and runs full apps in the browser through the StackBlitz WebContainer API. Stack: Angular, RxJS, NgRx and Firebase.</p></div>
+<ul><li>Added multiple sign-in options with Firebase Authentication: Google, GitHub, email/password and passwordless.</li><li>Rebuilt the landing page with an about section and a cleaner UI, and added section quizzes with Firebase Firestore and Cloud Functions.</li><li>Built user and learning dashboards with Angular Material and Cloud Functions, plus application walkthroughs and an introductory demo for new users.</li><li>Planned generative AI features, automated deployment and monitoring with a Vercel bot, and added contact and feedback options.</li><li>Prometheus and Grafana monitoring and GitHub Actions CI/CD. <a href="https://gsoc-causeway.vercel.app/">gsoc-causeway.vercel.app</a> · <a href="https://summerofcode.withgoogle.com/programs/2024/projects/wTxAXxEz">GSoC 2024 project</a></li></ul></div>
+<div class="job"><div class="top"><div><span class="ttl">Official Maintainer</span> · <a href="https://github.com/kubestellar">CNCF KubeStellar</a></div><div class="meta">Mar 2025 – present</div></div>
+<div class="jobimg"><img src="img/kubestellar.png" alt="KubeStellar" width="64" height="64"><p>KubeStellar is a CNCF project for managing workloads across many Kubernetes clusters. I work on the management UI, the Go backend, the infrastructure repos and the A2A and MCP server.</p></div>
+<ul><li>Develop across the React UI, Go backend and infrastructure repos; review contributor PRs.</li><li>CI/CD with GitHub Actions and Argo CD, and infrastructure as code to provision KubeStellar across cloud providers.</li></ul></div>
 <div class="job"><div class="top"><div><span class="ttl">Linux Foundation Mentorship (LFX) Mentee</span> · Cloud Native Computing Foundation (CNCF)</div><div class="meta">Feb 2025 – Jun 2025</div></div>
 <ul><li>Built GitOps automation workflows across a fleet of Kubernetes clusters, and Go backend services against Kubernetes APIs for workload orchestration and cluster state synchronisation. <a href="https://mentorship.lfx.linuxfoundation.org/project/b3805d32-03c4-4d5f-b56e-613ac24629c1">Linux Foundation Mentorship project</a></li></ul></div>
 <div class="job"><div class="top"><div><span class="ttl">Software Engineer Intern</span> · UC Open Source Office, California</div><div class="meta">Feb 2024 – Nov 2024</div></div>
@@ -221,6 +231,8 @@ ul.list li:last-child{border-bottom:0}
 <section id="honors"><div class="wrap">
 <h2>Community, honors and awards</h2>
 <ul class="list">
+<li><span class="ttl">Coder Registry Contributor</span> <span class="meta">· 2024 · <a href="https://registry.coder.com/contributors/mavrickrishi">profile</a></span></li>
+<li><span class="ttl">Google Summer of Code mentored project</span> <span class="meta">· 2026 · <a href="https://summerofcode.withgoogle.com/programs/2026/projects/NGv7AdEq">project page</a></span></li>
 <li><span class="ttl">Docker Ambassador</span> <span class="meta">· <a href="https://www.docker.com/captains/rishi-mondal/">profile</a></span></li>
 <li><span class="ttl">eBPF Foundation Community Advocacy Fellow</span> <span class="meta">· 2026 · <a href="https://ebpf.foundation/ebpf-foundation-announces-2026-community-advocacy-fellowship-recipients/">announcement</a></span></li>
 <li><span class="ttl">Recognised by the CNCF CEO at KubeCon India</span> <span class="meta">· for community impact</span></li>
@@ -229,8 +241,6 @@ ul.list li:last-child{border-bottom:0}
 <li><span class="ttl">Top 10 Finalist, ONDC Google Cloud Hackathon</span> <span class="meta">· 2023</span></li>
 <li><span class="ttl">Cast AI APA Hero</span> <span class="meta">· <a href="https://credsverse.com/credentials/9adb916f-80a7-4dfb-8b3d-ef1dc0a29c25">credential</a></span>, <span class="ttl">LIFT Scholar</span>, <span class="ttl">Harvard HPAIR Delegate</span> <span class="meta">· 2025 · <a href="https://www.hpair.org/">HPAIR</a></span></li>
 <li><span class="ttl">Code4GovTech Campus Leader</span></li>
-<li><span class="ttl">Coder Registry Contributor</span> <span class="meta">· 2024 · <a href="https://registry.coder.com/contributors/mavrickrishi">profile</a></span></li>
-<li><span class="ttl">Google Summer of Code mentored project</span> <span class="meta">· 2026 · <a href="https://summerofcode.withgoogle.com/programs/2026/projects/NGv7AdEq">project page</a></span></li>
 </ul>
 </div></section>
 
