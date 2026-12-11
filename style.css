@@ -70,4 +70,23 @@ nav a{font-size:14px}
 .shot{margin:0 0 28px}
 .shot img{display:block;width:100%;height:auto;border-radius:2px}
 .shot figcaption{font:14.5px/1.5 system-ui,sans-serif;color:var(--mut);margin-top:8px}
+
+/* responsive nav and layout */
+nav .wrap{flex-wrap:wrap;overflow:visible;white-space:normal;gap:4px 14px}
+nav a{padding:2px 0;font-size:13.5px}
+img,svg{max-width:100%}
+@media (max-width:640px){
+ body{font-size:17px}
+ .wrap{padding:0 18px}
+ nav .wrap{gap:4px 14px}
+ section{padding:36px 0}
+ header h1{font-size:34px}
+ .avatar{float:none;display:block;width:150px;height:188px;margin:0 0 16px}
+ .grid .stat{flex-direction:column;gap:0}
+ .jobimg{flex-direction:column}
+ .skills{grid-template-columns:1fr}
+ .stage{max-height:260px}
+ .two .card p{padding-right:0}
+ .two .card h3{padding-right:48px}
+}
 nav .wrap{scrollbar-width:none}nav .wrap::-webkit-scrollbar{display:none}
