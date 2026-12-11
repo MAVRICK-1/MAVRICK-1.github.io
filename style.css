@@ -1,0 +1,42 @@
+:root{--bg:#f4efe6;--fg:#26231f;--mut:#6a6358;--line:#d8cfbd;--card:transparent;--acc:#8c3a1f;--accbg:transparent}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1714;--fg:#ebe4d6;--mut:#a0978a;--line:#363029;--acc:#e0916b}}
+body{font:18px/1.7 Georgia,"Iowan Old Style","Palatino Linotype",serif}
+.wrap{max-width:780px}
+nav,.meta,.btn,.stat span,.skills div b{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+nav{background:var(--bg);backdrop-filter:none}
+nav a{font-size:13px}
+nav a:hover{color:var(--acc)}
+a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+h1,h2,h3{font-weight:700;letter-spacing:0}
+h2{font-size:20px;font-family:system-ui,sans-serif;letter-spacing:.04em;color:var(--mut);font-weight:600;margin:0 0 20px}
+section{border-top:1px solid var(--line);padding:40px 0}
+
+.card,.stat{background:none;border:0;border-radius:0;box-shadow:none;padding:0;position:relative}
+.two,.grid{display:block;margin-top:0}
+.two .card,.grid .stat{padding:0 0 18px;margin:0 0 18px;border-bottom:1px dotted var(--line)}
+.two .card:last-child,.grid .stat:last-child{border-bottom:0}
+.two .card h3{font-size:18px;margin-bottom:4px;padding-right:56px}
+.two .card p{font-size:16px;color:var(--mut);padding-right:48px}
+.card[style]{border:0!important}
+.card.cncf{border-bottom:1px dotted var(--line);padding-bottom:18px}
+
+.grid .stat{display:flex;gap:16px;align-items:baseline;padding:8px 0;margin:0;border:0}
+.grid .stat b{font-size:20px;min-width:96px}
+.grid .stat .gsoc{display:none}
+
+.chips{gap:4px 0;display:block}
+.chip{background:none;border:0;padding:0;font-size:14px;color:var(--mut);border-radius:0}
+.chip:not(:last-child)::after{content:" / "}
+
+.btn{border-radius:0;padding:8px 14px}
+
+.avatar{float:right;width:170px;height:200px;object-fit:cover;object-position:50% 20%;border-radius:2px;margin:6px 0 14px 28px}
+header{padding:56px 0 24px}
+header h1{font-size:clamp(38px,6vw,56px)}
+header .wrap::after{content:"";display:block;clear:both}
+.logo{position:absolute;top:2px;right:0;width:36px;height:36px;border-radius:4px;object-fit:cover}
+.gsoc{display:block;height:18px;width:auto;margin-bottom:8px}
+@media (prefers-color-scheme:dark){.gsoc{background:#f4efe6;padding:5px 8px;border-radius:2px;height:28px;box-sizing:border-box}}
+.stage{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;object-position:50% 70%;margin:0 0 20px}
+ul.list li{padding:10px 0}
+@media (max-width:560px){.avatar{float:none;display:block;margin:0 0 16px}}

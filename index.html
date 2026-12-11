@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rishi Mondal — Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of an SRE and open-source maintainer. Lists talks, technical writing, mentoring (LFX, Google Summer of Code), projects, work experience and awards. Clean single-page résumé-style site with light and dark themes; also known as a developer portfolio or online CV.">
+<style>
+:root{--bg:#fafaf7;--fg:#16181d;--mut:#5d6470;--line:#e3e3dc;--card:#fff;--acc:#0b63ce;--accbg:#e8f1fc}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#e8eaee;--mut:#9aa1ad;--line:#242831;--card:#161a21;--acc:#6aa9ff;--accbg:#18263b}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.25;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding-top:12px;padding-bottom:12px;font-size:14px;white-space:nowrap}
+nav a{color:var(--mut)}nav a:hover{color:var(--fg);text-decoration:none}
+</style>
+<nav><div class="wrap">
+<a href="#about">About</a><a href="#cncf">CNCF</a><a href="#ebpf">eBPF</a><a href="#mentoring">Mentoring</a><a href="#opensource">Open source</a><a href="#talks">Talks</a><a href="#writing">Writing</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#honors">Honors</a><a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+header{padding:64px 0 28px}
+header h1{font-size:clamp(34px,6vw,52px);letter-spacing:-.02em}
+.role{font-size:19px;color:var(--mut);margin:8px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.chip{font-size:13px;padding:4px 11px;border-radius:99px;background:var(--accbg);color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 25%,transparent)}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px}
+</style>
+<header id="about"><div class="wrap">
+<img class="avatar" src="img/me.jpg" alt="Rishi Mondal" width="120" height="120">
+<h1>Rishi Mondal</h1>
+<p class="role">Site Reliability Engineer at Obmondo · Open Source Contributor · CNCF KubeStellar Maintainer · Developer Advocate</p>
+<p style="max-width:720px;margin:0 0 10px;font-weight:600">Linux Foundation Mentorship (LFX): Mentee to Maintainer to Mentor, all within a single year.</p>
+<p style="max-width:720px;margin:0">I run Kubernetes and Linux fleets in production, maintain open-source cloud native projects, and spend a lot of time helping other people make their first real contributions. I speak and write regularly, organise Cloud Native meetups in Kolkata, Hooghly and Durgapur, and mentor through the Linux Foundation Mentorship program (LFX) and Google Summer of Code. Based in Hooghly, West Bengal, India, and used to working remotely across time zones.</p>
+<div class="chips">
+<span class="chip">Open Source Contributor</span><span class="chip">CNCF KubeStellar Maintainer</span><span class="chip">Linux Foundation Mentorship (LFX) Mentor</span><span class="chip">GSoC Mentor (CNCF, OWASP)</span><span class="chip">Docker Ambassador</span><span class="chip">eBPF Foundation Fellow 2026</span>
+</div>
+<div class="links">
+<a href="https://contribcard.cncf.io/MAVRICK-1">CNCF Contributions</a><a href="https://mentorship.lfx.linuxfoundation.org/mentor/711a2840-0900-42c7-b115-b59799027e80">Linux Foundation Mentor profile</a><a href="https://github.com/MAVRICK-1">GitHub</a><a href="https://linkedin.com/in/rishi-mondal-5238b2282">LinkedIn</a><a href="https://www.docker.com/captains/rishi-mondal/">Docker profile</a>
+</div>
+</div></header>
+
+<style>
+section{padding:34px 0;border-top:1px solid var(--line)}
+section h2{font-size:24px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:26px;letter-spacing:-.01em}
+.stat span{font-size:14px;color:var(--mut)}
+</style>
+<section style="border-top:0;padding-top:8px"><div class="wrap">
+<div class="grid">
+<div class="stat"><img class="gsoc" src="img/gsoc-logo.svg" alt="Google Summer of Code" height="18"><b>2×</b><span>Google Summer of Code contributor (2024, 2025)</span></div>
+<div class="stat"><b>2026</b><span>Google Summer of Code Mentor for CNCF and OWASP</span></div>
+<div class="stat"><b>Mar 2025</b><span>Official maintainer, CNCF KubeStellar</span></div>
+<div class="stat"><b>5 and 5</b><span>Linux Foundation Mentorship programs mentored, mentees graduated</span></div>
+<div class="stat"><b>8</b><span>talk entries listed below, India and abroad</span></div>
+<div class="stat"><b>3</b><span>cities where I organise Cloud Native meetups</span></div>
+</div>
+</div></section>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.cncf{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.cncf p{margin:6px 0 0;color:var(--mut);max-width:560px}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;background:var(--acc);color:var(--bg);font-weight:600;font-size:15px}
+.btn:hover{text-decoration:none;opacity:.9}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:14px}
+.two .card h3{font-size:17px;margin-bottom:6px}
+.two .card p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section id="cncf"><div class="wrap">
+<h2>CNCF contributions</h2>
+<div class="card cncf">
+<div><h3>Contribution card</h3><p>My public contribution record across CNCF projects, generated by CNCF. Includes my work on KubeStellar and other cloud native repositories.</p></div>
+<a class="btn" href="https://contribcard.cncf.io/MAVRICK-1">View my CNCF card →</a>
+</div>
+<div class="two">
+<div class="card"><img class="logo" src="img/kubestellar.png" alt="" width="40" height="40"><h3>KubeStellar maintainer</h3><p>UI (React), Go backend and infrastructure repos of a multi-cluster Kubernetes platform. I review contributor pull requests and own the A2A and MCP server. <a href="https://github.com/kubestellar/ui/pulls?q=is%3Amerged+author%3AMAVRICK-1">Merged PRs</a></p></div>
+<div class="card"><img class="logo" src="img/cncf.png" alt="" width="40" height="40"><h3>Other CNCF work</h3><p>Maintainer on OpenEverest (featured in its contributor spotlight), member of the Kubernetes SIG Release team, and GSoC mentor at CNCF.</p></div>
+<div class="card" style="grid-column:1/-1"><h3>CNCF contributions at a glance</h3>
+<ul class="list" style="margin-top:6px">
+<li><span class="ttl">kubestellar/ui</span> · 110 commits <span class="meta">· React and Go management interface, dashboards, binding policies <a href="https://github.com/kubestellar/ui">repo</a></span></li>
+<li><span class="ttl">kubestellar/a2a</span> · 45 commits <span class="meta">· A2A and MCP server for agent-driven multi-cluster operations <a href="https://github.com/kubestellar/a2a">repo</a></span></li>
+<li><span class="ttl">kubestellar/kubestellar</span> · 9 commits and <span class="ttl">kubestellar/docs</span> · 5 commits <span class="meta">· core platform and documentation <a href="https://github.com/kubestellar">org</a></span></li>
+<li><span class="ttl">Karmada</span> · 3 commits <span class="meta">· Oct 2024: Trivy version bump, v1.11.1 image tag updates, CHANGELOG fix <a href="https://github.com/karmada-io/karmada">repo</a></span></li>
+<li><span class="ttl">OpenEverest</span> · 6 commits <span class="meta">· featured in the <a href="https://openeverest.io/blog/contributor-spotlight-rishi-mondal/">contributor spotlight</a></span></li>
+<li><span class="ttl">CNCF blog</span> <span class="meta">· <a href="https://www.cncf.io/blog/2026/05/28/the-kubernetes-integration-tax-prometheus-cilium-and-production-reality/">The Kubernetes Integration Tax</a></span></li>
+<li><span class="ttl">Linux Foundation Mentorship (LFX) and GSoC</span> <span class="meta">· mentee in 2025, mentor on five KubeStellar projects, GSoC 2026 mentor</span></li>
+<li><span class="ttl">CNCF Sandbox</span> <span class="meta">· part of the KubeAid CLI application, <a href="https://github.com/cncf/sandbox/issues/511">issue #511</a></span></li>
+</ul>
+<p class="meta" style="margin:10px 0 0">Commit counts are from the public git history. The full record is on my <a href="https://contribcard.cncf.io/MAVRICK-1">CNCF contribution card</a>.</p></div>
+</div>
+</div></section>
+
+<section id="ebpf"><div class="wrap">
+<h2>eBPF</h2>
+<div class="two" style="margin-top:0">
+<div class="card"><img class="logo" src="img/ebpf-foundation.png" alt="" width="40" height="40"><h3>eBPF Foundation Community Advocacy Fellow, 2026</h3><p>Selected for the 2026 cohort of the eBPF Foundation's Community and Advocacy Fellowship, which supports people growing the eBPF ecosystem through education, documentation and community work. <a href="https://ebpf.foundation/ebpf-foundation-announces-2026-community-advocacy-fellowship-recipients/">Announcement</a></p></div>
+<div class="card"><h3>Why eBPF</h3><p>It sits where my daily work is: Linux hosts, Kubernetes networking and observability. My CNCF post on Prometheus and Cilium metrics comes straight from debugging that stack in production, and my fellowship work builds on it.</p></div>
+</div>
+</div></section>
+
+<section id="mentoring"><div class="wrap">
+<h2>Mentoring</h2>
+<div class="two" style="margin-top:0">
+<div class="card"><h3>Linux Foundation Mentorship project: Building a Plugin System</h3><p>CNCF KubeStellar, 2025 Term 2 (Jun–Aug 2025). A plugin system with a Go backend API and React frontend so users can discover, install and manage plugins. Mentee: Aayush Saini. Completed.</p></div>
+<div class="card"><h3>Linux Foundation Mentorship project: Marketplace UI and UI Optimization</h3><p>CNCF KubeStellar, 2025 Term 2 (Jun–Aug 2025). A plugin marketplace UI with install, update and delete flows, plus advanced resource filtering across the UI. Mentee: Shivam Kumar. Completed.</p></div>
+<div class="card"><h3>Linux Foundation Mentorship project: End-to-End Playwright Testing</h3><p>CNCF KubeStellar, 2025 Term 3 (Sep–Nov 2025). Playwright test suites using the Page Object Model, WebSocket and REST mocking, visual regression and cross-browser runs in CI. Mentee: Nupur Shivani. Completed.</p></div>
+<div class="card"><h3>Linux Foundation Mentorship project: MCP and A2A Communication Framework</h3><p>CNCF KubeStellar, 2025 Term 3 (Sep–Nov 2025). A Model Context Protocol server with A2A coordination for AI agents working across multi-cluster Kubernetes. Mentee: Hemanshu Baviskar. Completed.</p></div>
+<div class="card"><h3>Linux Foundation Mentorship project: Developer Relations and Community Growth</h3><p>CNCF KubeStellar, 2025 Term 3 (Sep–Nov 2025). Building KubeStellar UI's community with content, demo livestreams, contributor docs and event representation. Mentee: Sagar Utekar. Completed.</p></div>
+<div class="card"><h3>Linux Foundation Mentorship (LFX) Mentor</h3><p>Linux Foundation / CNCF, since May 2025. 5 programs mentored, 5 mentees graduated, all on CNCF KubeStellar. I started as a Linux Foundation Mentorship mentee the same year. I guide mentees through real contributions on Go backends, GitOps and multi-cluster Kubernetes, including design discussion and PR review. <a href="https://mentorship.lfx.linuxfoundation.org/mentor/711a2840-0900-42c7-b115-b59799027e80">Linux Foundation mentor profile</a></p></div>
+<div class="card"><img class="gsoc" src="img/gsoc-logo.svg" alt="Google Summer of Code" height="22"><h3>GSoC Mentor, CNCF and OWASP</h3><p>Google Summer of Code 2026. Mentoring contributors at both CNCF and OWASP. <a href="https://summerofcode.withgoogle.com/programs/2026/projects/NGv7AdEq">Mentored project</a></p></div>
+<div class="card"><img class="gsoc" src="img/gsoc-logo.svg" alt="Google Summer of Code" height="22"><h3>GSoC Contributor, twice</h3><p>2024 and 2025 with UC OSPO (University of California). Built the Causeway learning platform in TypeScript, Angular and Firebase. <a href="https://gsoc-causeway.vercel.app/">gsoc-causeway.vercel.app</a></p></div>
+<div class="card"><h3>Hackathon mentor</h3><p>Code for Communities Hackathon, GDG Cloud Chandigarh, October 2026, at Chandigarh University.</p></div>
+</div>
+</div></section>
+
+<style>
+ul.list{list-style:none;margin:0;padding:0}
+ul.list li{padding:14px 0;border-bottom:1px solid var(--line)}
+ul.list li:last-child{border-bottom:0}
+.meta{font-size:13px;color:var(--mut)}
+.ttl{font-weight:600}
+</style>
+<section id="opensource"><div class="wrap">
+<h2>Open source contributor</h2>
+<p style="margin:0 0 14px;color:var(--mut)">Most of my work happens in public. These are the projects and communities I contribute to, review for, or maintain. Everything is on <a href="https://github.com/MAVRICK-1">my GitHub</a>.</p>
+<div class="two" style="margin-top:0">
+<div class="card" style="grid-column:1/-1;border-color:var(--acc)"><img class="logo" src="img/pgmpy.png" alt="" width="40" height="40"><h3>pgmpy <span class="chip" style="font-size:12px;vertical-align:middle">Featured</span></h3><p>17 merged PRs (Nov 2025 – Mar 2026) to pgmpy, the Python library for probabilistic graphical models and causal inference. The biggest: a <b>ConfusionMatrix class with an example notebook for evaluating causal graphs</b> (<a href="https://github.com/pgmpy/pgmpy/pull/2552">#2552</a>), and <b>exposures and outcomes properties on graph models</b> (<a href="https://github.com/pgmpy/pgmpy/pull/2400">#2400</a>). I also added <b>extension templates</b> for identification methods and metrics (<a href="https://github.com/pgmpy/pgmpy/pull/2520">#2520</a>, <a href="https://github.com/pgmpy/pgmpy/pull/2538">#2538</a>) and built out the library's dataset collection with 13 new datasets, including Cystic Fibrosis, credit approval, south-german-credit, seoul-bike, galton-stature, uscrime and college-plans. <a href="https://github.com/pgmpy/pgmpy/pulls?q=is%3Apr+is%3Amerged+author%3AMAVRICK-1">Merged PRs</a></p></div>
+<div class="card"><h3>KubeStellar (CNCF)</h3><p>Maintainer. UI, Go backend, infrastructure and the A2A and MCP server. <a href="https://github.com/kubestellar/ui/pulls?q=is%3Amerged+author%3AMAVRICK-1">Merged PRs</a></p></div>
+<div class="card"><img class="logo" src="img/karmada-io.png" alt="" width="40" height="40"><h3>Karmada (CNCF)</h3><p>Multi-cluster Kubernetes orchestration. Merged release-maintenance changes in Oct 2024: a Trivy scanner version update, image tag updates for Karmada components to v1.11.1, and a CHANGELOG fix. <a href="https://github.com/karmada-io/karmada">karmada-io/karmada</a></p></div>
+<div class="card"><img class="logo" src="img/percona.png" alt="" width="40" height="40"><h3>OpenEverest (CNCF)</h3><p>Maintainer and contributor, featured in the project's contributor spotlight. <a href="https://openeverest.io/blog/contributor-spotlight-rishi-mondal/">Spotlight</a></p></div>
+<div class="card"><h3>Kubernetes SIG Release</h3><p>Member of the release team.</p></div>
+<div class="card"><img class="logo" src="img/Obmondo.png" alt="" width="40" height="40"><h3>KubeAid and LinuxAid (Obmondo)</h3><p>Open-source GitOps and Linux fleet management, developed in the open. <a href="https://github.com/Obmondo/kubeaid">KubeAid</a> · <a href="https://github.com/Obmondo/LinuxAid">LinuxAid</a></p></div>
+<div class="card"><img class="logo" src="img/angular.png" alt="" width="40" height="40"><h3>Google Angular</h3><p>Contributions to the Angular project.</p></div>
+<div class="card"><img class="logo" src="img/coder.png" alt="" width="40" height="40"><h3>Coder Registry</h3><p>Built the Nexus Repository module. <a href="https://registry.coder.com/contributors/mavrickrishi">Profile</a></p></div>
+<div class="card"><img class="logo" src="img/InternetHealthReport.png" alt="" width="40" height="40"><h3>Internet Health Report: Internet Yellow Pages</h3><p>Two merged PRs to IYP, the Internet Health Report's Neo4j knowledge graph of internet data: a <b>RoVista crawler</b> that adds route-origin validation data (<a href="https://github.com/InternetHealthReport/internet-yellow-pages/pull/124">#124</a>, Feb 2024) and a fix that <b>compressed the RIPE ROA dataset</b> and updated its URLs (<a href="https://github.com/InternetHealthReport/internet-yellow-pages/pull/118">#118</a>, Jan 2024). I also wrote <a href="https://github.com/MAVRICK-1/IYP_Lib">IYP_Lib</a>, a Python library for querying IYP's Neo4j database with JSON and table output.</p></div>
+<div class="card"><img class="logo" src="img/opik.png" alt="" width="40" height="40"><h3>Opik (Comet)</h3><p>Three merged PRs to Opik, the open-source LLM evaluation and observability platform: a <b>Gretel integration</b> (<a href="https://github.com/comet-ml/opik/pull/2581">#2581</a>, Jul 2025), a <b>Google ADK cookbook</b> (<a href="https://github.com/comet-ml/opik/pull/2565">#2565</a>, Jul 2025) and a <b>Hugging Face datasets cookbook</b> (<a href="https://github.com/comet-ml/opik/pull/2538">#2538</a>, Jun 2025). <a href="https://github.com/comet-ml/opik/pulls?q=is%3Apr+state%3Amerged+author%3AMAVRICK-1">Merged PRs</a></p></div>
+<div class="card"><img class="logo" src="img/prequel-dev.png" alt="" width="40" height="40"><h3>Prequel CRE (Common Reliability Enumerations)</h3><p>Three merged PRs to an open standard for naming and detecting reliability problems, each adding detection rules with test logs: <b>AWS VPC CNI IP exhaustion</b> (Jul 2025), <b>AutoGPT recursive self-analysis loop</b> (Sep 2025), and a <b>Redis troubleshooting set</b> covering connection timeouts, auth failures, replication, persistence, slow queries, AOF corruption, max clients and OOM (Sep 2025). <a href="https://github.com/prequel-dev/cre/pulls?q=is%3Apr+state%3Amerged+author%3AMAVRICK-1">Merged PRs</a></p></div>
+<div class="card"><h3>CNCF contribution card</h3><p>CNCF's own record of my contributions across its projects. <a href="https://contribcard.cncf.io/MAVRICK-1">View card</a></p></div>
+</div>
+</div></section>
+
+<section id="talks"><div class="wrap">
+<h2>Talks</h2>
+<img class="stage" src="img/stage.jpg" alt="Rishi Mondal speaking on stage in front of a slide titled Who is talking" loading="lazy">
+<ul class="list">
+<li><div class="ttl">Invited speaker</div><div class="meta">WeAreDevelopers Conference, San Jose · Sep 2026</div></li>
+<li><div class="ttl"><a href="https://coscup.org/2026/en/track/545">Integrating LinuxAid with Juju</a></div><div class="meta">UbuCon Asia 2026 @ COSCUP, Taipei · Aug 2026</div></li>
+<li><div class="ttl"><a href="https://dubai.xopsconference.com/agenda">Agents Are the New Containers: Packaging AI Agents and Their Guardrails as OCI Kits</a></div><div class="meta">X-Ops Dubai 2026 · 1 Dec 2026</div></li>
+<li><div class="ttl"><a href="https://gdg.community.dev/events/details/google-gdg-cloud-chandigarh-presents-devfest-chandigarh-2026-1/">Your Agent Just Ran rm -rf: Sandboxing AI Agents from Docker to GKE Agent Sandbox</a></div><div class="meta">Google DevFest Chandigarh · 2026</div></li>
+<li><div class="ttl"><a href="https://ocgroups.dev/cncf/group/ahmedabad/event/qr4dt9s">KubeStellar</a></div><div class="meta">CNCF Projects Tour Ep. 10, Cloud Native Ahmedabad · virtual, 22 Jan 2026</div></li>
+<li><div class="ttl"><a href="https://sessionize.com/s/rishi-mondal/kserve-kagent-simplifying-ai-model-deployment-at-s/165548">KServe &amp; KAgent: Simplifying AI Model Deployment at Scale</a></div><div class="meta">KCD New Delhi 2026 · co-presented, 21 Feb 2026</div></li>
+<li><div class="ttl"><a href="https://ocgroups.dev/cncf/group/9qb7ddk/event/a8htvjm">KubeStellar: Mastering Multi-Cluster Kubernetes Management</a></div><div class="meta">Cloud Native Puja Meetup, Kolkata · 20 Sep 2025</div></li>
+<li><div class="ttl"><a href="https://community.cncf.io/events/details/cncf-cloud-native-chandigarh-presents-ctencf-chandigarh-edition/">KubeStellar: Managing Multicluster</a></div><div class="meta">CNCF Chandigarh Meetup · Jul 2025</div></li>
+<li><div class="ttl">Speaker, <a href="https://gdg.community.dev/events/details/google-gdg-on-campus-mckv-institute-of-engineering-howrah-india-presents-gdg-aarohan-2k26-installation-ceremony-amp-expert-tech-talks/">GDG Aarohan 2k26</a> and <a href="https://gdg.community.dev/events/details/google-gdg-kolkata-presents-pre-devfest-kolkata-builders-day-2026/">Pre-DevFest Kolkata Builders Day 2026</a></div><div class="meta">MCKV, Howrah and GDG Kolkata · 2026</div></li>
+</ul>
+</div></section>
+
+<section id="writing"><div class="wrap">
+<h2>Technical writing</h2>
+<ul class="list">
+<li><div class="ttl"><a href="https://www.cncf.io/blog/2026/05/28/the-kubernetes-integration-tax-prometheus-cilium-and-production-reality/">The Kubernetes Integration Tax: Prometheus, Cilium, and Production Reality</a></div><div class="meta">CNCF Blog · May 2026</div></li>
+<li><div class="ttl"><a href="https://thenewstack.io/cncf-projects-integration-production/">Why Prometheus couldn't see Cilium metrics at 2 a.m.</a></div><div class="meta">The New Stack</div></li>
+<li><div class="ttl"><a href="https://registry.coder.com/contributors/mavrickrishi">Nexus Repository module</a></div><div class="meta">Coder Registry contributor · 2024</div></li>
+<li><div class="ttl"><a href="https://openeverest.io/blog/contributor-spotlight-rishi-mondal/">OpenEverest Contributor Spotlight</a></div><div class="meta">Featured · Apr 2026</div></li>
+</ul>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects and integrations</h2>
+<div class="two" style="margin-top:0">
+<div class="card"><h3>KubeStellar A2A and MCP server</h3><p>Go, MCP, A2A, Kubernetes. Agent-driven multi-cluster operations for KubeStellar. Built and maintained by me. <a href="https://github.com/kubestellar">github.com/kubestellar</a></p></div>
+<div class="card"><h3>Artoo Translate plugin</h3><p>Go, vLLM (Qwen3-14B), Mattermost. Danish-to-English translation of text and .docx files for Obmondo's internal ops bot. Paragraph-level DOCX rewriting using only the Go standard library, with live progress for long jobs.</p></div>
+<div class="card"><h3>KubeAid and LinuxAid</h3><p>Obmondo's open-source GitOps suite for Kubernetes and Puppet/OpenVox-based Linux fleet management. I write and review code, test and roll out changes. <a href="https://github.com/Obmondo/kubeaid">KubeAid</a> · <a href="https://github.com/Obmondo/LinuxAid">LinuxAid</a></p></div>
+<div class="card"><h3>OpenEverest operator for KubeAid</h3><p>Adding the OpenEverest operator (a CNCF project) to KubeAid, with an install and manage guide that doubles as a blog post.</p></div>
+<div class="card"><h3>KubeAid CLI, CNCF Sandbox application</h3><p>Part of the team applying KubeAid CLI to the CNCF Sandbox and responding to TOC feedback. <a href="https://github.com/cncf/sandbox/issues/511">Issue #511</a></p></div>
+<div class="card"><h3>CNCF architecture entry for Obmondo</h3><p>Documented Obmondo's GitOps multi-cluster platform for the CNCF architecture listing.</p></div>
+<div class="card"><h3>KubeStellar UI</h3><p>React, Go, Kubernetes. KubeStellar's management interface with dashboards for workload distribution, cluster health and binding policies. <a href="https://github.com/kubestellar/ui">github.com/kubestellar/ui</a></p></div>
+<div class="card"><h3>Wanderlust</h3><p>Kubernetes, AWS, Terraform. A containerised web app deployed on AWS EKS with Terraform and Helm, with CI/CD on GitHub Actions and Jenkins and SonarQube quality gates. <a href="https://github.com/MAVRICK-1/WanderLustTravel-Mega-Project">GitHub</a></p></div>
+<div class="card"><h3>IYP Python Library</h3><p>Python library on Neo4j for large-scale internet topology analysis, built during an internship with the Internet Health Report. <a href="https://github.com/MAVRICK-1/IYP_Lib">Repository</a></p></div>
+<div class="card"><h3>Causeway learning platform</h3><p>Built during GSoC with TypeScript, Angular and Firebase, with Prometheus and Grafana monitoring and GitHub Actions CI/CD. <a href="https://gsoc-causeway.vercel.app/">Live site</a></p></div>
+</div>
+</div></section>
+
+<style>
+.job{padding:16px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.job .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.job ul{margin:8px 0 0;padding-left:20px;color:var(--mut);font-size:15px}
+.job li{margin:3px 0}
+</style>
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="job"><div class="top"><div><span class="ttl">Site Reliability Engineer</span> · <a href="https://obmondo.com">Obmondo (EnableIT)</a>, Remote</div><div class="meta">Feb 2026 – present</div></div>
+<ul><li>Operate production Kubernetes clusters across cloud and on-premise sites with KubeAid, and Linux fleets with LinuxAid.</li><li>Terraform for client infrastructure, Argo CD, sealed-secrets, cluster RBAC, Keycloak/OIDC, certificates with cert-manager.</li><li>Batch backup jobs on KubeAid clusters (Rook-Ceph storage, S3-compatible target), monitored and re-run on failure.</li><li>Prometheus and Grafana alerting and dashboards, on-call rotation, post-incident reports.</li><li>LLM pipelines in KubeAid and the Artoo internal ops bot.</li></ul></div>
+<div class="job"><div class="top"><div><span class="ttl">Official Maintainer</span> · <a href="https://github.com/kubestellar">CNCF KubeStellar</a></div><div class="meta">Mar 2025 – present</div></div>
+<ul><li>Develop across the React UI, Go backend and infrastructure repos; review contributor PRs.</li><li>CI/CD with GitHub Actions and Argo CD, and infrastructure as code to provision KubeStellar across cloud providers.</li></ul></div>
+<div class="job"><div class="top"><div><span class="ttl">Software Engineer</span> · Google Summer of Code, UC OSPO, California</div><div class="meta">May–Aug 2024 and May–Aug 2025</div></div>
+<ul><li>Selected twice. Built the Causeway platform with TypeScript, Angular and Firebase, plus Prometheus and Grafana monitoring and GitHub Actions CI/CD. <a href="https://gsoc-causeway.vercel.app/">gsoc-causeway.vercel.app</a></li></ul></div>
+<div class="job"><div class="top"><div><span class="ttl">Linux Foundation Mentorship (LFX) Mentee</span> · Cloud Native Computing Foundation (CNCF)</div><div class="meta">Feb 2025 – Jun 2025</div></div>
+<ul><li>Built GitOps automation workflows across a fleet of Kubernetes clusters, and Go backend services against Kubernetes APIs for workload orchestration and cluster state synchronisation. <a href="https://mentorship.lfx.linuxfoundation.org/project/b3805d32-03c4-4d5f-b56e-613ac24629c1">Linux Foundation Mentorship project</a></li></ul></div>
+<div class="job"><div class="top"><div><span class="ttl">Software Engineer Intern</span> · UC Open Source Office, California</div><div class="meta">Feb 2024 – Nov 2024</div></div>
+<ul><li>Built a TypeScript and Angular platform with RxJS and NgRx state management for academic research operations. <a href="https://ucsc-ospo.github.io/report/osre24/ucsc/causeway/20240513-rishimondal/">UC OSPO report</a></li></ul></div>
+<div class="job"><div class="top"><div><span class="ttl">Open Source Software Engineer Intern</span> · Internet Health Report, Tokyo</div><div class="meta">Nov 2023 – Jun 2024</div></div>
+<ul><li>Python library on Neo4j for internet topology analysis. <a href="https://github.com/MAVRICK-1/IYP_Lib">IYP Python Library</a></li><li>Merged a RoVista crawler and a RIPE ROA data fix into the Internet Yellow Pages project. <a href="https://github.com/InternetHealthReport/internet-yellow-pages">internet-yellow-pages</a></li></ul></div>
+<div class="job"><div class="top"><div><span class="ttl">Education</span> · BCA, Makaut University</div><div class="meta">2022 – 2025</div></div>
+<ul><li>Currently pursuing an MCA at Techno College Hooghly (Makaut University).</li></ul></div>
+</div></section>
+
+<section id="honors"><div class="wrap">
+<h2>Community, honors and awards</h2>
+<ul class="list">
+<li><span class="ttl">Docker Ambassador</span> <span class="meta">· <a href="https://www.docker.com/captains/rishi-mondal/">profile</a></span></li>
+<li><span class="ttl">eBPF Foundation Community Advocacy Fellow</span> <span class="meta">· 2026 · <a href="https://ebpf.foundation/ebpf-foundation-announces-2026-community-advocacy-fellowship-recipients/">announcement</a></span></li>
+<li><span class="ttl">Recognised by the CNCF CEO at KubeCon India</span> <span class="meta">· for community impact</span></li>
+<li><span class="ttl">Meetup organiser</span> <span class="meta">· Cloud Native Kolkata, Hooghly and Durgapur, 2025 – present</span></li>
+<li><span class="ttl">UbuCon Asia organising team</span>, campus hackathons and Docker community events</li>
+<li><span class="ttl">Top 10 Finalist, ONDC Google Cloud Hackathon</span> <span class="meta">· 2023</span></li>
+<li><span class="ttl">Cast AI APA Hero</span> <span class="meta">· <a href="https://credsverse.com/credentials/9adb916f-80a7-4dfb-8b3d-ef1dc0a29c25">credential</a></span>, <span class="ttl">LIFT Scholar</span>, <span class="ttl">Harvard HPAIR Delegate</span> <span class="meta">· 2025 · <a href="https://www.hpair.org/">HPAIR</a></span></li>
+<li><span class="ttl">Code4GovTech Campus Leader</span></li>
+<li><span class="ttl">Coder Registry Contributor</span> <span class="meta">· 2024 · <a href="https://registry.coder.com/contributors/mavrickrishi">profile</a></span></li>
+<li><span class="ttl">Google Summer of Code mentored project</span> <span class="meta">· 2026 · <a href="https://summerofcode.withgoogle.com/programs/2026/projects/NGv7AdEq">project page</a></span></li>
+</ul>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px 24px;font-size:15px}
+.skills div b{display:block;font-size:13px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+footer{padding:34px 0 60px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+</style>
+<section><div class="wrap">
+<h2>Skills</h2>
+<div class="skills">
+<div><b>eBPF</b>eBPF Foundation Community Advocacy Fellow; Cilium and kernel-level observability in Kubernetes</div>
+<div><b>Linux and packaging</b>systemd, networking and DNS, TLS/PKI, Puppet/OpenVox, Juju, OCI images, Helm</div>
+<div><b>AI and agents</b>LLM pipelines, vLLM, MCP and A2A servers, KServe, KAgent, agent sandboxing</div>
+<div><b>Containers and orchestration</b>Docker (Sandboxes, Model Runner), Kubernetes, OpenShift, multi-cluster</div>
+<div><b>Languages</b>Python, Go, Bash, TypeScript, YAML; also Java, C/C++, SQL</div>
+<div><b>Infrastructure and GitOps</b>Terraform, Argo CD, Ansible, sealed-secrets, cert-manager, Rook-Ceph</div>
+<div><b>Observability and ops</b>Prometheus, Grafana, alerting, on-call, incident response, GoAlert</div>
+<div><b>Security and identity</b>RBAC, Keycloak/OIDC, TLS/PKI, supply chain basics</div>
+<div><b>CI/CD and cloud</b>GitHub Actions, Jenkins, SonarQube, AWS (EKS, EC2, S3), Neo4j, Firebase, Angular, React</div>
+</div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+<h2 style="font-size:20px;color:var(--fg);margin-bottom:8px">Contact</h2>
+<p style="margin:0 0 6px">Email: mavrickrishi@gmail.com · <a href="https://linkedin.com/in/rishi-mondal-5238b2282">LinkedIn</a> · <a href="https://github.com/MAVRICK-1">GitHub</a></p>
+<p style="margin:0">Hooghly, West Bengal, India</p>
+</div></footer>
+<link rel="stylesheet" href="style.css">
+</body>
+</html>
